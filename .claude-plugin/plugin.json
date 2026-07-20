@@ -1,7 +1,7 @@
 {
   "name": "data-room-skill",
   "description": "Claude Code & Codex skill that builds an M&A or fundraising data room as one live, tracked index page — published via the ReportRoom MCP.",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "author": {
     "name": "Dasha Bulaeva",
     "url": "https://github.com/dashaworks"

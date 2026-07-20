@@ -1,6 +1,6 @@
 # Data Room — a Claude Code & Codex skill for M&A and fundraising data rooms
 
-> **Status: in development.** The skill content is not published yet.
+> **Status: unreleased.** The skill is written and this repo is private until launch; it has not yet been exercised end-to-end against a live Business-plan account.
 
 Assemble a real data room from your agent session — documents, access control, identified
 viewers — and then find out **who actually read what**.
@@ -8,7 +8,7 @@ viewers — and then find out **who actually read what**.
 Not a folder of links with a hopeful "please don't share this." A room with a passcode or an
 invite list, an NDA, an expiry date, and per-viewer engagement you can act on.
 
-## What it will do
+## What it does
 
 - **Assemble the room** from documents you publish in the same session — cap table, metrics,
   contracts, customer proof — in the order diligence actually runs, so nobody emails you
