@@ -1,7 +1,6 @@
 # Data Room — a Claude Code & Codex skill for M&A and fundraising data rooms
 
-> **Status: in development.** The skill content is not published yet. This repo reserves the
-> home for it; the canonical bundle lives at [report-skills](https://github.com/dashaworks/report-skills).
+> **Status: in development.** The skill content is not published yet.
 
 Turn the pile of documents a raise or a sale actually requires — metrics, cap table, contracts,
 customer proof — into **one live, tracked index page** you send as a single link.
@@ -14,6 +13,8 @@ actually opened it.
 
 - Take the documents and numbers you already have and assemble a clean, navigable
   **data room index page** — sections, descriptions, and links, not a naked file dump.
+- Structure it the way diligence actually runs: the index mirrors what an investor asks
+  for in order, so nobody emails you asking where the cap table is.
 - Publish it to a live URL you control, so updating a number does not mean re-sending
   a new attachment to twelve people.
 - Report back **view analytics**, so "did they look at it?" has an answer.
@@ -28,20 +29,23 @@ actually opened it.
 
 ## Install
 
-Part of the [report-skills](https://github.com/dashaworks/report-skills) family. Once published:
-
 ```bash
 /plugin marketplace add dashaworks/data-room-skill
 ```
 
-Want every report and deck skill instead of just this one?
-Install the bundle: [`dashaworks/report-skills`](https://github.com/dashaworks/report-skills).
-
 ## How it works
 
-Publishes through the **ReportRoom MCP server** — the agent fetches the design system,
-authors the page, lints it, and publishes to a live URL with analytics attached.
-See [reportroom.io](https://reportroom.io).
+Publishes through the **[ReportRoom](https://reportroom.io) MCP server** — the agent fetches
+the design system, authors the page, lints it, and publishes to a live URL with analytics
+attached. ReportRoom is a hosted service; the skill provisions a free account in-conversation
+on first use, and published pages carry a small "Published with ReportRoom" footer credit.
+
+## Related skills
+
+- [report-skills](https://github.com/dashaworks/report-skills) — the general bundle:
+  research reports, recurring client reports, tracked proposals, decks, and a design pass
+- [seo-client-report-skill](https://github.com/dashaworks/seo-client-report-skill) — monthly SEO client reporting
+- [share-as-link-skill](https://github.com/dashaworks/share-as-link-skill) — any AI output → a live URL
 
 ## License
 
