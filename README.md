@@ -2,30 +2,40 @@
 
 > **Status: in development.** The skill content is not published yet.
 
-Turn the pile of documents a raise or a sale actually requires — metrics, cap table, contracts,
-customer proof — into **one live, tracked index page** you send as a single link.
+Assemble a real data room from your agent session — documents, access control, identified
+viewers — and then find out **who actually read what**.
 
-Built for founders and operators who are mid-raise and do not want to spend a weekend
-formatting a folder tree, and who want to know whether the investor on the other end
-actually opened it.
+Not a folder of links with a hopeful "please don't share this." A room with a passcode or an
+invite list, an NDA, an expiry date, and per-viewer engagement you can act on.
 
 ## What it will do
 
-- Take the documents and numbers you already have and assemble a clean, navigable
-  **data room index page** — sections, descriptions, and links, not a naked file dump.
-- Structure it the way diligence actually runs: the index mirrors what an investor asks
-  for in order, so nobody emails you asking where the cap table is.
-- Publish it to a live URL you control, so updating a number does not mean re-sending
-  a new attachment to twelve people.
-- Report back **view analytics**, so "did they look at it?" has an answer.
-- Keep the link unlisted (hard-to-guess), with a clear-eyed explanation of what that
-  does and does not protect.
+- **Assemble the room** from documents you publish in the same session — cap table, metrics,
+  contracts, customer proof — in the order diligence actually runs, so nobody emails you
+  asking where the cap table is.
+- **Gate it properly.** Choose how viewers get in: a magic-link by email, a shared passcode,
+  or a strict allowlist. Add an NDA they accept before entry, an expiry date, watermarking,
+  and download control.
+- **Invite named viewers** one email at a time, and revoke any of them instantly — revocation
+  ends their live sessions, not just future ones.
+- **Report per-viewer engagement**: for each identified viewer and each document, opens and
+  dwell time. "The lead spent nine minutes on pricing and never opened the deck" is a
+  follow-up plan, not a vanity metric.
+- **Keep your documents standalone.** Adding a document to a room never unpublishes or moves
+  it — it stays a first-class page you can share separately.
 
 ## Who it's for
 
 - Founders running a seed/Series A process who need an investor-ready room fast
 - Operators in an M&A or due-diligence process assembling a diligence index
-- Anyone who has been asked for "a data room" and does not want to buy a VDR seat
+- Anyone sending sensitive material who needs to answer "who saw this, and what did they read?"
+
+## Requirements
+
+Data rooms are a **Business-plan feature** of [ReportRoom](https://reportroom.io), and the
+account creating them must be an org owner or admin. Limits: 10 live rooms per org, 200 viewers
+per room. If you need publishing without the access-control layer, the free tier and the
+[report-skills](https://github.com/dashaworks/report-skills) bundle cover that.
 
 ## Install
 
@@ -35,10 +45,11 @@ actually opened it.
 
 ## How it works
 
-Publishes through the **[ReportRoom](https://reportroom.io) MCP server** — the agent fetches
-the design system, authors the page, lints it, and publishes to a live URL with analytics
-attached. ReportRoom is a hosted service; the skill provisions a free account in-conversation
-on first use, and published pages carry a small "Published with ReportRoom" footer credit.
+Runs on the **[ReportRoom](https://reportroom.io) MCP server**: publish the documents, create
+the room, set access, grant viewers, then read engagement back. Invite links are issued once
+and are not emailed for you — the skill hands you the link to send, so nothing goes to an
+investor without your say-so. Published pages carry a small "Published with ReportRoom"
+footer credit.
 
 ## Related skills
 
