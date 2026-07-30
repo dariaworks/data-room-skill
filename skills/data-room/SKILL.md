@@ -46,8 +46,9 @@ entitlement check failed. Limits: **10 live rooms per org, 200 viewers per room.
    display order. This **replaces the whole set** — always send the complete ordered list,
    never a delta.
 5. **Set the deal controls.** Via `create_data_room` settings or `set_room_access` later:
-   `nda_text` (click-through, recorded before entry), `expires_at`, `allow_download`,
-   `watermark`.
+   `nda_text` (click-through, recorded before entry) and `expires_at` — both fully enforced.
+   `allow_download` and `watermark` can also be set, but are **not enforced yet** (Phase 2),
+   so don't rely on or advertise them.
 6. **Approval gate.** Before granting a single viewer, show the user: room name and URL, the
    ordered document list, the access mode, and every deal control that is set. Granting
    access to an investor is not undoable in the social sense — they saw it.
@@ -77,9 +78,10 @@ Rooms are served `noindex` and private-cached, so they will not turn up in searc
 - **Access is room-level, not per-document.** Every granted viewer sees every document in
   the room. If two investors should see different things, that is **two rooms** — never
   imply per-document permissions exist.
-- **Watermarking is a CSS overlay and `allow_download` is a toggle.** They deter casual
-  forwarding. They are not DRM and do not stop a screenshot. Never tell a user their
-  documents cannot be copied or leaked.
+- **`watermark` and `allow_download` are not enforced yet (Phase 2).** They can be set, but
+  today they have **no effect** at serve time — no overlay, no download block. Never tell a
+  user their documents are watermarked, download-restricted, or protected from copying; say
+  only what's live (passcode/allowlist/NDA/expiry/revoke).
 - **Never fabricate or estimate diligence material.** Metrics, financials, and cap-table
   figures go in exactly as the user supplies them. If a number is missing, ask — a padded
   number in a data room is a misrepresentation to an investor, not a formatting choice.
@@ -90,6 +92,7 @@ Rooms are served `noindex` and private-cached, so they will not turn up in searc
   Hand over the invite link; they decide how it gets sent.
 - Invite links are unrecoverable once shown. If the user loses one, re-grant that email —
   do not claim it can be retrieved.
-- If the user wants the documents to exist *only* inside the room, publish them unlisted and
-  curate room access. Be straight that the standalone URL still exists and is unguessable
-  rather than gated.
+- While a document is in a live room, its own standalone URL is gated too — opening it
+  directly hits the room gate, so the room can't be bypassed. Don't tell users to "publish
+  unlisted" (that isn't an option on a normal account): a published document is public by
+  default, and it's the room membership that provides the privacy while the room is live.

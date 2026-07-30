@@ -1,6 +1,6 @@
 # Data Room — a Claude Code & Codex skill for M&A and fundraising data rooms
 
-> **Status: unreleased.** The skill is written and this repo is private until launch; it has not yet been exercised end-to-end against a live Business-plan account.
+> **Status: new.** Freshly published and not yet exercised end-to-end against a live Business-plan account — feedback and issues welcome.
 
 Assemble a real data room from your agent session — documents, access control, identified
 viewers — and then find out **who actually read what**.
@@ -14,8 +14,8 @@ invite list, an NDA, an expiry date, and per-viewer engagement you can act on.
   contracts, customer proof — in the order diligence actually runs, so nobody emails you
   asking where the cap table is.
 - **Gate it properly.** Choose how viewers get in: a magic-link by email, a shared passcode,
-  or a strict allowlist. Add an NDA they accept before entry, an expiry date, watermarking,
-  and download control.
+  or a strict allowlist. Add an NDA they accept before entry and an expiry date. (Watermarking
+  and download control are on the roadmap — configurable today but not yet enforced.)
 - **Invite named viewers** one email at a time, and revoke any of them instantly — revocation
   ends their live sessions, not just future ones.
 - **Report per-viewer engagement**: for each identified viewer and each document, opens and
