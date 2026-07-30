@@ -1,6 +1,6 @@
 ---
 name: data-room
-description: Build and run a fundraising or M&A data room — assemble published documents into one access-controlled room, gate it with email/passcode/allowlist plus NDA and expiry, invite named viewers, and read per-viewer engagement back to drive follow-ups. Use when the user says "data room", "diligence", "send this to investors", "share with the buyer", or asks "who opened it / what did they read". Requires a ReportRoom Business plan. Not for a single shareable report (use report-publisher) or a one-off tracked proposal (use proposal-tracker).
+description: Build and run a fundraising or M&A data room — assemble published documents into one access-controlled room, gate it with email/passcode/allowlist plus NDA and expiry, invite named viewers, and read per-viewer engagement back to drive follow-ups. Use when the user says "data room", "virtual data room", "VDR", "diligence", "send this to investors", "share with the buyer", or asks "who opened it / what did they read". Requires a ReportRoom Business plan. Not for a single shareable report (use report-publisher) or a one-off tracked proposal (use proposal-tracker).
 ---
 
 # Data Room

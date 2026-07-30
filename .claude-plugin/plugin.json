@@ -1,6 +1,6 @@
 {
   "name": "data-room-skill",
-  "description": "Claude Code & Codex skill that builds an M&A or fundraising data room as one live, tracked index page — published via the ReportRoom MCP.",
+  "description": "Claude Code & Codex skill that builds a virtual data room for startup fundraising or M&A due diligence — access-gated (email/passcode/allowlist, NDA, expiry) with per-viewer analytics, via the ReportRoom MCP.",
   "version": "0.1.0",
   "author": {
     "name": "Dasha Bulaeva",
@@ -8,5 +8,5 @@
   },
   "license": "MIT",
   "homepage": "https://github.com/dashaworks/data-room-skill",
-  "keywords": ["data-room","m-and-a","due-diligence","fundraising","virtual-data-room","startups","investors","claude-skills","codex-skills","mcp"]
+  "keywords": ["data-room","virtual-data-room","m-and-a-data-room","due-diligence-data-room","investor-data-room","data-room-for-startups","due-diligence","fundraising","m-and-a","startups","investors","docsend-alternative","claude-skills","codex-skills","mcp"]
 }
