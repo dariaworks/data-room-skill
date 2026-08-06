@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/social-preview.png" alt="Data Room — a virtual data room skill for Claude Code and Codex: M&A and fundraising due diligence data rooms with per-viewer analytics, via the ReportRoom MCP" width="900" />
+</p>
+
 # Data Room — a virtual data room skill for Claude Code & Codex (fundraising and M&A)
 
 > **Status: new.** Freshly published and not yet exercised end-to-end against a live Business-plan account — feedback and issues welcome.
