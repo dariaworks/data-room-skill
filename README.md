@@ -6,11 +6,17 @@
 
 > **Status: new.** Freshly published and not yet exercised end-to-end against a live Business-plan account — feedback and issues welcome.
 
-**data-room** is a skill for Claude Code and Codex that builds an **M&A data room** or a
-**due diligence data room** for investors from an agent session: it publishes the documents,
-applies access control, invites identified viewers, and reads back per-viewer engagement data
-(who opened which documents). It is a data room for startups raising a round, operated from
-the agent session rather than a VDR dashboard.
+**data-room-skill** is a bundle of three skills for Claude Code and Codex that operate an
+**M&A data room** or a **due diligence data room** for investors from an agent session:
+publishing the documents and setting the gate, managing viewers, and reading per-viewer
+engagement data (who opened which documents). It is a data room for startups raising a
+round, operated from the agent session rather than a VDR dashboard.
+
+| Skill | What it does | Say things like |
+|---|---|---|
+| **data-room** | Publish documents and assemble them into an access-gated room (email/passcode/allowlist, NDA, expiry) | "set up the investor data room", "diligence room for the buyer" |
+| **room-access** | Grant viewers (single-use invite links), revoke instantly, rotate passcodes, update NDA/expiry | "invite a.chen to the room", "revoke their access", "rotate the passcode" |
+| **room-engagement** | Per-viewer, per-document opens and dwell time, translated into deal follow-ups | "did they look at the data room?", "who opened the financials?" |
 
 A room is access-gated rather than an open folder of links: it can require a passcode or an
 invite list, present an NDA before entry, expire on a set date, and record per-viewer

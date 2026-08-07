@@ -5,21 +5,37 @@
     "url": "https://github.com/dashaworks"
   },
   "metadata": {
-    "description": "Claude Code & Codex skill that builds a virtual data room for startup fundraising or M&A due diligence — access-gated (email/passcode/allowlist, NDA, expiry) with per-viewer analytics, via the ReportRoom MCP."
+    "description": "Three Claude Code & Codex skills for virtual data rooms (startup fundraising, M&A due diligence): data-room builds an access-gated room (email/passcode/allowlist, NDA, expiry), room-access manages viewers and invite links, room-engagement reads per-viewer analytics. Via the ReportRoom MCP; Business plan."
   },
   "plugins": [
     {
       "name": "data-room-skill",
       "source": "./",
-      "description": "Claude Code & Codex skill that builds a virtual data room for startup fundraising or M&A due diligence — access-gated (email/passcode/allowlist, NDA, expiry) with per-viewer analytics, via the ReportRoom MCP.",
-      "version": "0.1.0",
+      "description": "Three Claude Code & Codex skills for virtual data rooms (startup fundraising, M&A due diligence): data-room builds an access-gated room (email/passcode/allowlist, NDA, expiry), room-access manages viewers and invite links, room-engagement reads per-viewer analytics. Via the ReportRoom MCP; Business plan.",
+      "version": "0.2.0",
       "author": {
         "name": "Dasha Bulaeva",
         "url": "https://github.com/dashaworks"
       },
       "homepage": "https://github.com/dashaworks/data-room-skill",
       "license": "MIT",
-      "keywords": ["data-room","virtual-data-room","m-and-a-data-room","due-diligence-data-room","investor-data-room","data-room-for-startups","due-diligence","fundraising","m-and-a","startups","investors","docsend-alternative","claude-skills","codex-skills","mcp"],
+      "keywords": [
+        "data-room",
+        "virtual-data-room",
+        "m-and-a-data-room",
+        "due-diligence-data-room",
+        "investor-data-room",
+        "data-room-for-startups",
+        "due-diligence",
+        "fundraising",
+        "m-and-a",
+        "startups",
+        "investors",
+        "docsend-alternative",
+        "claude-skills",
+        "codex-skills",
+        "mcp"
+      ],
       "category": "productivity"
     }
   ]
