@@ -95,13 +95,13 @@ Traditional virtual data room pricing is typically quote-based. ReportRoom's pri
 data rooms are a **Business-plan feature** of [ReportRoom](https://reportroom.io) at
 **$59/mo**, and the account creating them must be an org owner or admin. Limits: 10 live
 rooms per org, 200 viewers per room. For publishing without the access-control layer, the
-free tier and the [report-skills](https://github.com/dashaworks/report-skills) bundle cover
+free tier and the [report-skills](https://github.com/dariaworks/report-skills) bundle cover
 that case.
 
 ## Install
 
 ```bash
-/plugin marketplace add dashaworks/data-room-skill
+/plugin marketplace add dariaworks/data-room-skill
 ```
 
 ## How it works
@@ -115,11 +115,11 @@ Published pages carry a small "Published with ReportRoom" footer credit.
 
 ## Related skills
 
-- [report-skills](https://github.com/dashaworks/report-skills) — the AI report generator
+- [report-skills](https://github.com/dariaworks/report-skills) — the AI report generator
   bundle: research reports, recurring client reports, tracked proposals, decks, and a design pass
-- [seo-client-report-skill](https://github.com/dashaworks/seo-client-report-skill) — monthly
+- [seo-client-report-skill](https://github.com/dariaworks/seo-client-report-skill) — monthly
   SEO client reports with live, shareable URLs
-- [share-as-link-skill](https://github.com/dashaworks/share-as-link-skill) — publish any AI
+- [share-as-link-skill](https://github.com/dariaworks/share-as-link-skill) — publish any AI
   output as a live shareable link
 - [ReportRoom](https://reportroom.io) — the publishing platform underneath: publish and
   track documents from Claude Code, Codex, or any MCP client

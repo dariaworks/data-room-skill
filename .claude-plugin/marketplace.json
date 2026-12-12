@@ -2,7 +2,7 @@
   "name": "data-room-skill",
   "owner": {
     "name": "Dasha Bulaeva",
-    "url": "https://github.com/dashaworks"
+    "url": "https://github.com/dariaworks"
   },
   "metadata": {
     "description": "Three Claude Code & Codex skills for virtual data rooms (startup fundraising, M&A due diligence): data-room builds an access-gated room (email/passcode/allowlist, NDA, expiry), room-access manages viewers and invite links, room-engagement reads per-viewer analytics. Via the ReportRoom MCP; Business plan."
@@ -15,9 +15,9 @@
       "version": "0.2.0",
       "author": {
         "name": "Dasha Bulaeva",
-        "url": "https://github.com/dashaworks"
+        "url": "https://github.com/dariaworks"
       },
-      "homepage": "https://github.com/dashaworks/data-room-skill",
+      "homepage": "https://github.com/dariaworks/data-room-skill",
       "license": "MIT",
       "keywords": [
         "data-room",
